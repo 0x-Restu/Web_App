@@ -1,0 +1,6 @@
+{
+  "name": "Portofolio Aplikasi Android",
+  "description": "Portofolio modern yang menampilkan kumpulan aplikasi Android terbaik: Absensi Sekolah, ZeroEffort, FariMark, dan peninjauan Project Rahasia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

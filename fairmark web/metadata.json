@@ -1,0 +1,6 @@
+{
+  "name": "FairMark",
+  "description": "Website landing page untuk FairMark — aplikasi anti-cheating ujian sekolah Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
